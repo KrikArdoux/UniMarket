@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniMarket - Inicio de Sesión</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="contenedor-fondo d-flex justify-content-center align-items-center min-vh-100">
+        <div class="tarjeta-formulario">
+            <h1 class="titulo-principal text-center">UniMarket</h1>
+            <p class="subtitulo text-center mb-4">Inicio de sesión</p>
+
+            <form action="ServletInicioSesion" method="POST">
+                <div class="mb-3">
+                    <label for="correo-electronico" class="form-label fw-bold">Correo electrónico:</label>
+                    <input type="email" class="form-control" id="correo-electronico" name="correoElectronico" placeholder="matricula@utez.edu.mx" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="contrasena" class="form-label fw-bold">Contraseña:</label>
+                    <div class="position-relative">
+                        <input type="password" class="form-control" id="contrasena" name="contrasena" placeholder="............." required>
+                        <i class="bi bi-eye text-muted icono-ojo" id="boton-ojo"></i>
+                    </div>
+                </div>
+
+                <div class="mb-3 form-check">
+                    <input type="checkbox" class="form-check-input" id="recordarme" name="recordarme">
+                    <label class="form-check-label text-muted" for="recordarme">Recordarme</label>
+                </div>
+
+                <div class="mb-3">
+                    <a href="recuperar-contrasena.html" class="enlace-olvido fw-bold">¿Olvidaste tu contraseña?</a>
+                </div>
+
+                <button type="submit" class="btn boton-naranja w-100 fw-bold mb-4">Iniciar sesión</button>
+            </form>
+
+            <div class="text-center">
+                <p class="texto-registro">¿Aún no tienes cuenta? <a href="registro.html" class="enlace-registro fw-bold">Regístrate</a></p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="login.js"></script>
+</body>
+</html>
