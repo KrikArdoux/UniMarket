@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniMarket - Registro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="registro.css">
+</head>
+<body>
+    <div class="contenedor-fondo d-flex justify-content-center align-items-center min-vh-100 py-5">
+        <div class="tarjeta-formulario">
+            <h1 class="titulo-principal text-center">UniMarket</h1>
+            <p class="subtitulo text-center mb-4">Registro</p>
+
+            <form action="ServletRegistro" method="POST">
+                <div class="mb-3">
+                    <label for="nombre" class="form-label fw-bold">Nombre:</label>
+                    <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Brandon Alexander Sánchez Pérez" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="correo" class="form-label fw-bold">Correo Institucional:</label>
+                    <input type="email" class="form-control" id="correo" name="correo" placeholder="Matricula@utez.edu.mx" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="carrera" class="form-label fw-bold">Carrera:</label>
+                    <select class="form-select form-control" id="carrera" name="carrera" required>
+                        <option value="" disabled selected hidden>Desarrollo de Software Multiplataforma</option>
+                        <option value="1">Desarrollo de Software Multiplataforma</option>
+                        <option value="2">Diseño Digital</option>
+                        <option value="3">Administración</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label for="contrasena" class="form-label fw-bold">Contraseña:</label>
+                    <div class="position-relative">
+                        <input type="password" class="form-control input-pass" id="contrasena" name="contrasena" placeholder="............." required>
+                        <i class="bi bi-eye text-muted icono-ojo" id="boton-ojo-1"></i>
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <label for="confirmar-contrasena" class="form-label fw-bold">Confirmar Contraseña:</label>
+                    <div class="position-relative">
+                        <input type="password" class="form-control input-pass" id="confirmar-contrasena" name="confirmarContrasena" placeholder="............." required>
+                        <i class="bi bi-eye text-muted icono-ojo" id="boton-ojo-2"></i>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn boton-naranja w-100 fw-bold mb-4">Crear Cuenta</button>
+            </form>
+
+            <div class="text-center">
+                <p class="texto-registro">¿Ya tienes cuenta? <a href="index.html" class="enlace-registro fw-bold">Iniciar Sesión</a></p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="registro.js"></script>
+</body>
+</html>

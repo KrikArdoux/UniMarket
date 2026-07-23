@@ -1,0 +1,101 @@
+body {
+    background-color: #FFF7EF; 
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.contenedor-fondo {
+    background-color: #FFF7EF; 
+}
+
+.tarjeta-formulario {
+    background-color: #FFFFFF;
+    width: 100%;
+    max-width: 450px;
+    padding: 50px 40px;
+    border-radius: 4px;
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.15); 
+}
+
+.titulo-principal {
+    color: #FB7701; 
+    font-weight: 800;
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.subtitulo {
+    color: #000000;
+    font-size: 24px;
+}
+
+.form-label {
+    font-size: 16px;
+    color: #000000;
+}
+
+.form-control, .form-select {
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 16px;
+    border: 1px solid #D1D1D1;
+    color: #888888;
+}
+
+.input-pass {
+    padding-right: 45px; 
+}
+
+.form-select {
+    cursor: pointer;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #FB7701; 
+    box-shadow: none;
+    outline: 1px solid #FB7701; 
+}
+
+.icono-ojo {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 18px;
+    z-index: 10;
+    pointer-events: auto;
+}
+
+input[type="password"]::-ms-reveal,
+input[type="password"]::-ms-clear {
+    display: none;
+}
+
+.boton-naranja {
+    background-color: #FB7701; 
+    color: #FFFFFF;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 4px;
+}
+
+.boton-naranja:hover {
+    background-color: #E26B01; 
+    color: #FFFFFF;
+}
+
+.texto-registro {
+    font-size: 16px;
+    color: #000000;
+}
+
+.enlace-registro {
+    color: #FB7701; 
+    text-decoration: none;
+}
+.enlace-registro:hover {
+    color: #E26B01;
+    text-decoration: underline;
+}
